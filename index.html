@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TradeLearn - Master Trading with Logic, Confidence & Clarity</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div class="loading-screen" id="loadingScreen">
+        <div class="loader">
+            <div class="loader-text">TRADELEARN</div>
+            <div class="loader-progress">
+                <div class="progress-bar" id="progressBar"></div>
+            </div>
+            <div class="loader-percentage" id="loaderPercentage">0%</div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <span class="logo-text">TRADELEARN</span>
+                <div class="logo-dot"></div>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link">HOME</a></li>
+                <li><a href="#courses" class="nav-link">COURSES</a></li>
+                <li><a href="#methodology" class="nav-link">METHODOLOGY</a></li>
+                <li><a href="#testimonials" class="nav-link">TESTIMONIALS</a></li>
+                <li><a href="#about" class="nav-link">ABOUT</a></li>
+                <li><a href="#contact" class="nav-link">CONTACT</a></li>
+            </ul>
+            <div class="nav-cta">
+                <a href="#courses" class="btn btn-primary">Start Learning</a>
+            </div>
+            <div class="hamburger" id="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-background">
+            <canvas id="heroCanvas"></canvas>
+            <div class="grid-overlay"></div>
+        </div>
+        <div class="hero-container">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <span>🔥 NEW COURSE AVAILABLE</span>
+                </div>
+                <h1 class="hero-title">
+                    <span class="title-line">Master Trading with</span>
+                    <span class="title-highlight">Logic, Confidence & Clarity</span>
+                </h1>
+                <p class="hero-description">
+                    Transform your trading journey through practical, real-world learning. 
+                    Master price action, risk management, and develop the mindset of successful traders.
+                </p>
+                <div class="hero-cta">
+                    <a href="#courses" class="btn btn-primary btn-large">
+                        <span>Explore Courses</span>
+                        <div class="btn-icon">→</div>
+                    </a>
+                    <a href="#demo" class="btn btn-secondary btn-large">
+                        <span>Watch Demo</span>
+                        <div class="btn-icon">▶</div>
+                    </a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <div class="stat-number">2,000+</div>
+                        <div class="stat-label">Students Trained</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">4.9/5</div>
+                        <div class="stat-label">Rating</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">92%</div>
+                        <div class="stat-label">Success Rate</div>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="floating-cards">
+                    <div class="trading-card card-1">
+                        <div class="card-icon">📈</div>
+                        <div class="card-title">Price Action</div>
+                        <div class="card-desc">Master Market Patterns</div>
+                    </div>
+                    <div class="trading-card card-2">
+                        <div class="card-icon">🛡️</div>
+                        <div class="card-title">Risk Management</div>
+                        <div class="card-desc">Protect Your Capital</div>
+                    </div>
+                    <div class="trading-card card-3">
+                        <div class="card-icon">🎯</div>
+                        <div class="card-title">Precision Trading</div>
+                        <div class="card-desc">Perfect Entry & Exit</div>
+                    </div>
+                    <div class="trading-card card-4">
+                        <div class="card-icon">🧠</div>
+                        <div class="card-title">Trading Psychology</div>
+                        <div class="card-desc">Develop Pro Mindset</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us Section -->
+    <section class="why-choose" id="features">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Why Our Trading Education Stands Apart</h2>
+                <p class="section-subtitle">Experience the difference with our proven methodology</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">🔮</div>
+                    <h3 class="feature-title">Practical First Approach</h3>
+                    <p class="feature-description">No abstract theories—learn trading through practical techniques you can apply immediately. Every concept is tied to real market scenarios.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">⚡</div>
+                    <h3 class="feature-title">Accelerated Skill Development</h3>
+                    <p class="feature-description">Our focused curriculum eliminates the fluff, reducing your learning curve from years to months through targeted skill development.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">👥</div>
+                    <h3 class="feature-title">Community-Powered Learning</h3>
+                    <p class="feature-description">Join a vibrant community of traders where shared insights accelerate your growth and provide accountability.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="skills" id="skills">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Skills You'll Master</h2>
+                <p class="section-subtitle">Gain practical trading skills that set you apart</p>
+            </div>
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <div class="skill-visual">
+                        <canvas class="skill-canvas" data-skill="price-action"></canvas>
+                    </div>
+                    <div class="skill-content">
+                        <h3 class="skill-title">Price Action Reading</h3>
+                        <h4 class="skill-subtitle">Spot Market Trends</h4>
+                        <p class="skill-description">Learn to interpret candlestick patterns and market moves for smarter trades.</p>
+                    </div>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-visual">
+                        <canvas class="skill-canvas" data-skill="risk-management"></canvas>
+                    </div>
+                    <div class="skill-content">
+                        <h3 class="skill-title">Risk Management</h3>
+                        <h4 class="skill-subtitle">Protect Your Capital</h4>
+                        <p class="skill-description">Master strategies to minimize losses and preserve your trading funds.</p>
+                    </div>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-visual">
+                        <canvas class="skill-canvas" data-skill="precision-trading"></canvas>
+                    </div>
+                    <div class="skill-content">
+                        <h3 class="skill-title">Precision Entry & Exit</h3>
+                        <h4 class="skill-subtitle">Trade with Confidence</h4>
+                        <p class="skill-description">Discover techniques for entering and exiting trades at the right moments.</p>
+                    </div>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-visual">
+                        <canvas class="skill-canvas" data-skill="trading-mindset"></canvas>
+                    </div>
+                    <div class="skill-content">
+                        <h3 class="skill-title">Trading Mindset</h3>
+                        <h4 class="skill-subtitle">Think Like a Pro</h4>
+                        <p class="skill-description">Build discipline and emotional control to stay focused and consistent.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Methodology Section -->
+    <section class="methodology" id="methodology">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Our Learning Methodology</h2>
+                <p class="section-subtitle">A Revolutionary Approach to Trading Education</p>
+            </div>
+            <div class="methodology-grid">
+                <div class="method-card">
+                    <div class="method-number">01</div>
+                    <h3 class="method-title">Master Price Action Analysis</h3>
+                    <ul class="method-features">
+                        <li>✔️ Candlestick Pattern Recognition</li>
+                        <li>✔️ Support & Resistance Mastery</li>
+                        <li>✔️ Market Structure Analysis</li>
+                    </ul>
+                </div>
+                <div class="method-card">
+                    <div class="method-number">02</div>
+                    <h3 class="method-title">Develop Intraday Trading Precision</h3>
+                    <ul class="method-features">
+                        <li>✔️ Entry & Exit Timing</li>
+                        <li>✔️ Risk Management Systems</li>
+                        <li>✔️ Psychology & Mindset Training</li>
+                    </ul>
+                </div>
+                <div class="method-card">
+                    <div class="method-number">03</div>
+                    <h3 class="method-title">Build Your Trading System</h3>
+                    <ul class="method-features">
+                        <li>✔️ Strategy Framework Development</li>
+                        <li>✔️ Testing & Optimization</li>
+                        <li>✔️ Journal & Performance Analysis</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials" id="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Traders Who Transformed Their Approach</h2>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <p>"I've taken multiple trading courses before, but this one finally helped me develop a consistent approach. The practical examples and step-by-step process for building my own trading system were game-changers."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">V</div>
+                        <div class="author-info">
+                            <div class="author-name">Vishal Yadav</div>
+                            <div class="author-role">Successful Trader</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <p>"What sets this course apart is how it addresses the psychological aspects of trading. Learning to manage emotions and develop discipline has been just as valuable as the technical knowledge I gained."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">S</div>
+                        <div class="author-info">
+                            <div class="author-name">Suraj Singh</div>
+                            <div class="author-role">Professional Trader</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <p>"As a complete beginner, I was worried about keeping up, but the step-by-step approach made everything clear. The community support and personal feedback made a huge difference in my learning journey."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">R</div>
+                        <div class="author-info">
+                            <div class="author-name">Raj Patel</div>
+                            <div class="author-role">Aspiring Trader</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2 class="section-title">About TradeLearn</h2>
+                    <h3 class="about-subtitle">From Struggling Trader to Educator</h3>
+                    <p>My trading journey began over a decade ago when I first discovered the world of financial markets. Like many, I started with enthusiasm but faced numerous challenges and setbacks.</p>
+                    <p>After years of struggling with inconsistent results, I realized that most trading education focused on the wrong things—complex indicators, unrealistic strategies, and vague concepts rather than practical skills.</p>
+                    <p>I founded TradeLearn with a mission to provide the kind of practical, no-nonsense trading education I wish I had when starting out. My goal is to help you avoid the years of struggle and accelerate your path to becoming a competent, confident trader.</p>
+                    <div class="credentials">
+                        <div class="credential">Trading Coach</div>
+                        <div class="credential">Master's in Trading Psychology</div>
+                    </div>
+                </div>
+                <div class="about-visual">
+                    <div class="about-image">
+                        <div class="image-placeholder">
+                            <span>📊</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta" id="courses">
+        <div class="container">
+            <div class="cta-content">
+                <h2 class="cta-title">Ready to Transform Your Trading?</h2>
+                <p class="cta-description">Join thousands of successful traders who started their journey with TradeLearn</p>
+                <div class="cta-buttons">
+                    <a href="#contact" class="btn btn-primary btn-large">Start Your Journey</a>
+                    <a href="#demo" class="btn btn-outline btn-large">Watch Demo</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" id="contact">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <div class="footer-logo">TRADELEARN</div>
+                    <p class="footer-description">Empowering traders with practical knowledge and real-world skills.</p>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h4>Learn</h4>
+                        <a href="#courses">Courses</a>
+                        <a href="#methodology">Methodology</a>
+                        <a href="#testimonials">Success Stories</a>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Company</h4>
+                        <a href="#about">About Us</a>
+                        <a href="#contact">Contact</a>
+                        <a href="#privacy">Privacy Policy</a>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Connect</h4>
+                        <a href="#twitter">Twitter</a>
+                        <a href="#linkedin">LinkedIn</a>
+                        <a href="#youtube">YouTube</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 TradeLearn. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
